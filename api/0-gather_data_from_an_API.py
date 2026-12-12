@@ -1,5 +1,7 @@
 #!/usr/bin/python3
 
+"""Gather employee TODO list progress from a REST API."""
+
 import requests
 import sys
 
