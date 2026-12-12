@@ -8,15 +8,17 @@ if __name__ == "__main__":
     employee_id = int(sys.argv[1])
 
     # Retrieve employee information
-    user_url = "https://jsonplaceholder.typicode.com/users/{}".format(employee_id)
+    user_url = "https://jsonplaceholder.typicode.com/users/{}"
+        .format(employee_id)
     user_response = requests.get(user_url)
     user_data = user_response.json()
 
     employee_name = user_data.get("name")
 
     # Retrieve employee TODO tasks
+    params = {"userId": employee_id}
     todos_url = "https://jsonplaceholder.typicode.com/todos"
-    todos_response = requests.get(todos_url, params={"userId": employee_id})
+    todos_response = requests.get(todos_url, params=params)
     todos_data = todos_response.json()
 
     # Calculate task progress
@@ -35,4 +37,3 @@ if __name__ == "__main__":
     # Display completed task titles
     for task in completed_tasks:
         print("\t {}".format(task.get("title")))
-
