@@ -15,7 +15,7 @@ if __name__ == "__main__":
     user_response = requests.get(user_url)
     user_data = user_response.json()
 
-    employee_name = user_data.get("name")
+    employee_name = user_data.get("username")
 
     # Retrieve employee TODO tasks
     params = {"userId": employee_id}
