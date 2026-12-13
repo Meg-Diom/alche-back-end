@@ -1,8 +1,8 @@
 #!/usr/bin/python3
 """Gather employee TODO list progress from a REST API."""
 
-import sys
 import requests
+import sys
 
 if __name__ == "__main__":
     employee_id = int(sys.argv[1])
