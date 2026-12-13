@@ -1,5 +1,6 @@
 
 #!/usr/bin/python3
+
 """Export employee TODO list progress to JSON."""
 
 import json
@@ -39,4 +40,3 @@ if __name__ == "__main__":
     # Export the data into a JSON file
     with open(f"{employee_id}.json", "w") as file:
         json.dump(data, file)
-
