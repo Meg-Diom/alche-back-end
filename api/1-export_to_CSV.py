@@ -41,4 +41,3 @@ if __name__ == "__main__":
                 todo_status,
                 todo_title
             ])
-
