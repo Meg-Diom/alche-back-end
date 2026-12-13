@@ -1,15 +1,17 @@
 #!/usr/bin/python3
 """Gather employee TODO list progress from a REST API."""
 
-import requests
 import sys
+import requests
 
 if __name__ == "__main__":
     employee_id = int(sys.argv[1])
 
     # Retrieve employee information
-    user_url = "https://jsonplaceholder.typicode.com/users/{}"
+    user_url = (
+        "https://jsonplaceholder.typicode.com/users/{}"
         .format(employee_id)
+    )
     user_response = requests.get(user_url)
     user_data = user_response.json()
 
